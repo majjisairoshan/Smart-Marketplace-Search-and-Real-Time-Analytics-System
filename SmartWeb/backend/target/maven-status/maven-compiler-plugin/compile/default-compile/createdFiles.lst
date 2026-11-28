@@ -1,0 +1,6 @@
+com\smartweb\repository\ProductRepository.class
+com\smartweb\service\ProductService.class
+com\smartweb\controller\ProductController.class
+com\smartweb\model\Product.class
+com\smartweb\config\DataLoader.class
+com\smartweb\SmartWebApplication.class
